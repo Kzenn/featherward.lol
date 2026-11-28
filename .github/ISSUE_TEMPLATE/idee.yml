@@ -1,0 +1,19 @@
+name: Une idée / An idea
+description: Ce qui te manque, ce qui t'aiderait en partie. / What you miss, what would help you in your games.
+labels: [idée]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Ton idée / Your idea
+    validations:
+      required: true
+  - type: textarea
+    id: pourquoi
+    attributes:
+      label: Ce qu'elle t'apporterait / What it would bring you
+  - type: dropdown
+    id: jeu
+    attributes:
+      label: Jeu / Game
+      options: [League of Legends, TFT, Les deux / Both]

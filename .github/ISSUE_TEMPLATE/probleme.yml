@@ -1,0 +1,32 @@
+name: Un problème / A problem
+description: Quelque chose ne marche pas comme prévu. / Something doesn't work as expected.
+labels: [problème]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Les tickets sont **publics** : n'y mets ni ton Riot ID ni celui d'un autre joueur.
+        Issues are **public**: don't put your Riot ID or anyone else's here.
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Ce qui s'est passé / What happened
+      description: Ce que tu faisais, ce que tu attendais, ce que tu as vu. / What you were doing, what you expected, what you saw.
+    validations:
+      required: true
+  - type: dropdown
+    id: jeu
+    attributes:
+      label: Jeu / Game
+      options: [League of Legends, TFT, Les deux / Both]
+  - type: textarea
+    id: rapport
+    attributes:
+      label: Rapport / Report
+      description: Featherward, Réglages, Signaler un problème, Copier le rapport. / Featherward, Settings, Report a problem, Copy the report.
+      render: text
+  - type: markdown
+    attributes:
+      value: |
+        Une capture aide souvent : l'appareil photo de la barre de Featherward capture la fenêtre ; glisse l'image ici.
+        A screenshot often helps: the camera in Featherward's bar captures the window; drag the image here.
