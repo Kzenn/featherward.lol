@@ -1,10 +1,10 @@
 {
   "version_format": 1,
-  "version": "0.72.0",
-  "publie_ms": 1795898256510,
-  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.72.0/featherward-v0.72.0-windows-x64.exe",
-  "sha256": "82710072c60bbce41383661c9ff28ac49a88a29ac729e81fa9f1ca723f06fe3f",
-  "taille": 9684992,
+  "version": "0.73.0",
+  "publie_ms": 1795903917399,
+  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.73.0/featherward-v0.73.0-windows-x64.exe",
+  "sha256": "da239494f1efe39be277ecf97fc02317ec5af3193985ff708abe35d0ce774e06",
+  "taille": 9718272,
   "notes_fr": "",
   "notes_en": ""
 }
