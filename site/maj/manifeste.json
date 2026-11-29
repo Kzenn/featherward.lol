@@ -1,10 +1,10 @@
 {
   "version_format": 1,
-  "version": "0.78.1",
-  "publie_ms": 1795948042702,
-  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.78.1/featherward-v0.78.1-windows-x64.exe",
-  "sha256": "45d6ff46441e636712d9b1259dbf040196521d011f03b30410317cb0b2b6f788",
-  "taille": 10240512,
-  "notes_fr": "Correctif : la fiche d'un champion s'ouvre toujours, même sans partie dessus ou client fermé.",
-  "notes_en": "Fix: a champion's page always opens, even with no games on it or with the client closed."
+  "version": "0.80.1",
+  "publie_ms": 1795954679447,
+  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.80.1/featherward-v0.80.1-windows-x64.exe",
+  "sha256": "d99400e47446c10971372945279e88fd4105e6ff66baae7950cfd86a8d86dac1",
+  "taille": 10270720,
+  "notes_fr": "Refonte graphique : écran de fin de partie avec tuiles comparées, historiques, filtres, réglages, accueil, contrastes et textes revus.",
+  "notes_en": "Visual overhaul: end-of-game screen with compared tiles, match histories, filters, settings, welcome screen, contrast and text fixes."
 }
