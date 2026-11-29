@@ -1,10 +1,10 @@
 {
   "version_format": 1,
-  "version": "0.81.4",
-  "publie_ms": 1795976147791,
-  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.81.4/featherward-v0.81.4-windows-x64.exe",
-  "sha256": "c6424c91991dcb30b7f6693b7e59f1df1abdd3d76f9a02328b65cb73e2d596b6",
-  "taille": 10271232,
-  "notes_fr": "Les portraits des champions s'affichent sur les fiches de combat de la carte d'une partie ; bibliothèque de signature mise à jour.",
-  "notes_en": "Champion portraits now show on the fight cards of a game's map; signature library updated."
+  "version": "0.82.0",
+  "publie_ms": 1795981833366,
+  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.82.0/featherward-v0.82.0-windows-x64.exe",
+  "sha256": "0a06ccd6956f5bf5ec2b696db725cfdc65caa96424decbcb90cd523feb263941",
+  "taille": 10269184,
+  "notes_fr": "Sélection : les onglets Build, Runes et Conseils prennent toute la largeur, les cinq cartes du build tiennent sur une rangée, et les ults adverses passent dans Conseils. Les menus de filtres gardent leur flèche vers le bas.",
+  "notes_en": "Champ select: the Build, Runes and Tips tabs span the full width, the five build cards fit on one row, and enemy ultimates move to Tips. Filter menus keep their arrow pointing down."
 }
