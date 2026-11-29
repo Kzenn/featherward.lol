@@ -1,10 +1,10 @@
 {
   "version_format": 1,
-  "version": "0.81.0",
-  "publie_ms": 1795959164938,
-  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.81.0/featherward-v0.81.0-windows-x64.exe",
-  "sha256": "58e54f0ccc2c1caf820b07a053021820cbadcf1e5f49572e8b8692cb4c1a2e3f",
-  "taille": 10267136,
-  "notes_fr": "Sélection : la bannière « Prépare ta partie » réduite à l'essentiel (build principal, runes, imports), le détail du build juste en dessous.",
-  "notes_en": "Champ select: the « Prepare your game » banner trimmed to the essentials (core build, runes, imports), with the build details right below."
+  "version": "0.81.1",
+  "publie_ms": 1795960967926,
+  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.81.1/featherward-v0.81.1-windows-x64.exe",
+  "sha256": "5e743a1a7748c36fd8d58e42f30760f759a606ce9713077b157491d71a5be947",
+  "taille": 10268160,
+  "notes_fr": "Correctif important : l'historique gardé sur ton ordinateur ne perd plus de parties quand le client du jeu redémarre.",
+  "notes_en": "Important fix: the match history kept on your computer no longer loses games when the game client restarts."
 }
