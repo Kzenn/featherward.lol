@@ -1,10 +1,10 @@
 {
   "version_format": 1,
-  "version": "0.81.2",
-  "publie_ms": 1795969050304,
-  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.81.2/featherward-v0.81.2-windows-x64.exe",
-  "sha256": "5db3f5528fe70fdd192f8994a7a12bcb9a81a9bd2ebacdb816724b8ce239c0be",
-  "taille": 10269184,
-  "notes_fr": "Partie en cours lue une seule fois au chargement, et petites corrections après une séance de tests sur le vrai client.",
-  "notes_en": "The game in progress is read only once when it loads, plus small fixes after a test session on the real client."
+  "version": "0.81.4",
+  "publie_ms": 1795976147791,
+  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.81.4/featherward-v0.81.4-windows-x64.exe",
+  "sha256": "c6424c91991dcb30b7f6693b7e59f1df1abdd3d76f9a02328b65cb73e2d596b6",
+  "taille": 10271232,
+  "notes_fr": "Les portraits des champions s'affichent sur les fiches de combat de la carte d'une partie ; bibliothèque de signature mise à jour.",
+  "notes_en": "Champion portraits now show on the fight cards of a game's map; signature library updated."
 }
