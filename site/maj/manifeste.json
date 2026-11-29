@@ -1,10 +1,10 @@
 {
   "version_format": 1,
-  "version": "0.78.0",
-  "publie_ms": 1795945973013,
-  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.78.0/featherward-v0.78.0-windows-x64.exe",
-  "sha256": "f863cfef921d1c4395f170e32707a9da7e97cd7251380713bf21ebecd7521c13",
-  "taille": 10237440,
-  "notes_fr": "Ton année : le récapitulatif de ton année LoL et TFT, à enregistrer en image. Après ta partie : le résumé de la partie qui vient de finir. Fiche d'un champion depuis tes champions. TFT : bilan du set et bilan réel de tes compos enregistrées. Collection : les chromas ne comptent plus comme des skins.",
-  "notes_en": "Your year: a recap of your LoL and TFT year, savable as an image. After your game: a summary of the game you just finished. Champion page from your champions. TFT: set recap and real results of your saved comps. Collection: chromas no longer count as skins."
+  "version": "0.78.1",
+  "publie_ms": 1795948042702,
+  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.78.1/featherward-v0.78.1-windows-x64.exe",
+  "sha256": "45d6ff46441e636712d9b1259dbf040196521d011f03b30410317cb0b2b6f788",
+  "taille": 10240512,
+  "notes_fr": "Correctif : la fiche d'un champion s'ouvre toujours, même sans partie dessus ou client fermé.",
+  "notes_en": "Fix: a champion's page always opens, even with no games on it or with the client closed."
 }
