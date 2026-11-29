@@ -1,10 +1,10 @@
 {
   "version_format": 1,
-  "version": "0.73.0",
-  "publie_ms": 1795903917399,
-  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.73.0/featherward-v0.73.0-windows-x64.exe",
-  "sha256": "da239494f1efe39be277ecf97fc02317ec5af3193985ff708abe35d0ce774e06",
-  "taille": 9718272,
-  "notes_fr": "",
-  "notes_en": ""
+  "version": "0.78.0",
+  "publie_ms": 1795945973013,
+  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.78.0/featherward-v0.78.0-windows-x64.exe",
+  "sha256": "f863cfef921d1c4395f170e32707a9da7e97cd7251380713bf21ebecd7521c13",
+  "taille": 10237440,
+  "notes_fr": "Ton année : le récapitulatif de ton année LoL et TFT, à enregistrer en image. Après ta partie : le résumé de la partie qui vient de finir. Fiche d'un champion depuis tes champions. TFT : bilan du set et bilan réel de tes compos enregistrées. Collection : les chromas ne comptent plus comme des skins.",
+  "notes_en": "Your year: a recap of your LoL and TFT year, savable as an image. After your game: a summary of the game you just finished. Champion page from your champions. TFT: set recap and real results of your saved comps. Collection: chromas no longer count as skins."
 }
