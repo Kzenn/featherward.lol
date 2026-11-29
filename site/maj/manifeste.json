@@ -1,10 +1,10 @@
 {
   "version_format": 1,
-  "version": "0.80.1",
-  "publie_ms": 1795954679447,
-  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.80.1/featherward-v0.80.1-windows-x64.exe",
-  "sha256": "d99400e47446c10971372945279e88fd4105e6ff66baae7950cfd86a8d86dac1",
-  "taille": 10270720,
-  "notes_fr": "Refonte graphique : écran de fin de partie avec tuiles comparées, historiques, filtres, réglages, accueil, contrastes et textes revus.",
-  "notes_en": "Visual overhaul: end-of-game screen with compared tiles, match histories, filters, settings, welcome screen, contrast and text fixes."
+  "version": "0.81.0",
+  "publie_ms": 1795959164938,
+  "url": "https://github.com/Kzenn/featherward.lol/releases/download/v0.81.0/featherward-v0.81.0-windows-x64.exe",
+  "sha256": "58e54f0ccc2c1caf820b07a053021820cbadcf1e5f49572e8b8692cb4c1a2e3f",
+  "taille": 10267136,
+  "notes_fr": "Sélection : la bannière « Prépare ta partie » réduite à l'essentiel (build principal, runes, imports), le détail du build juste en dessous.",
+  "notes_en": "Champ select: the « Prepare your game » banner trimmed to the essentials (core build, runes, imports), with the build details right below."
 }
